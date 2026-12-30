@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#100021">
+<title>MS Earning Party</title>
+<style>
+*{box-sizing:border-box} html,body{margin:0;min-height:100%;font-family:Arial,"Noto Sans Arabic",sans-serif;background:#090014;color:#fff}
+body{display:flex;justify-content:center}.app{width:100%;max-width:480px;min-height:100svh;background:radial-gradient(ellipse at 50% 15%,#4d087c 0,#17002e 42%,#080012 100%);display:flex;flex-direction:column;overflow:hidden;position:relative}
+.hero{width:100%;height:min(69svh,760px);min-height:440px;background-image:linear-gradient(180deg,transparent 78%,#100019 100%),url("assets/login-hero.jpg");background-size:cover;background-position:center top}
+.login{padding:12px 22px calc(20px + env(safe-area-inset-bottom));margin-top:-4px;display:flex;flex-direction:column;gap:12px}
+.tagline{text-align:center;color:#e9d2ff;font-size:13px;margin:0 0 2px;letter-spacing:.3px}
+.btn{border:0;border-radius:999px;min-height:58px;width:100%;display:flex;align-items:center;justify-content:center;gap:12px;font-size:17px;font-weight:700;cursor:pointer;text-decoration:none}
+.google{background:#fff;color:#17102a}.facebook{background:#0866ff;color:white}.phone{background:linear-gradient(100deg,#f6d36e,#bd7d13);color:#1a0926}
+.google .g{font-size:25px;font-weight:900;color:#4285f4}.facebook .f{font-size:25px;font-weight:900}.phone .p{font-size:22px}
+.terms{display:flex;gap:9px;align-items:flex-start;color:#eee;font-size:12px;line-height:1.5;margin:3px 4px}.shield{color:#c33bff;font-size:20px}
+.settings{text-align:center;color:#d43cff;background:none;border:0;font-size:14px;font-weight:700;padding:8px;cursor:pointer}
+.note{font-size:10px;color:#b9a9c8;text-align:center;margin:0 8px 4px}
+</style>
+</head>
+<body>
+<main class="app">
+  <section class="hero" role="img" aria-label="MS Earning Party: Watch, Earn, Enjoy"></section>
+  <section class="login">
+    <p class="tagline">شاهدي الفيديوهات • افتحي اللايف • العبي واستمتعي</p>
+    <button class="btn google" onclick="demo('Google')"><span class="g">G</span> Continue with Google <span>›</span></button>
+    <button class="btn facebook" onclick="demo('Facebook')"><span class="f">f</span> Continue with Facebook <span>›</span></button>
+    <button class="btn phone" onclick="document.getElementById('phonePanel').hidden=false"><span class="p">☎</span> الدخول برقم الهاتف</button>
+    <div id="phonePanel" hidden style="background:#21102f;border:1px solid #7841a0;border-radius:16px;padding:12px">
+      <label for="country" style="display:block;font-size:12px;margin-bottom:7px">اختاري الدولة / Country</label>
+      <select id="country" style="width:100%;padding:12px;border-radius:10px;margin-bottom:8px;background:#fff;color:#111">
+        <option value="+216">🇹🇳 تونس (+216)</option><option value="+213">🇩🇿 الجزائر (+213)</option><option value="+212">🇲🇦 المغرب (+212)</option><option value="+20">🇪🇬 مصر (+20)</option><option value="+966">🇸🇦 السعودية (+966)</option><option value="+971">🇦🇪 الإمارات (+971)</option><option value="+33">🇫🇷 فرنسا (+33)</option><option value="+1">🇺🇸 الولايات المتحدة (+1)</option><option value="+44">🇬🇧 المملكة المتحدة (+44)</option><option value="+49">🇩🇪 ألمانيا (+49)</option><option value="+39">🇮🇹 إيطاليا (+39)</option><option value="+34">🇪🇸 إسبانيا (+34)</option><option value="+90">🇹🇷 تركيا (+90)</option><option value="+other">دولة أخرى / Other</option>
+      </select>
+      <input id="mobile" type="tel" placeholder="رقم الهاتف" style="width:100%;padding:13px;border:0;border-radius:10px;font-size:16px">
+      <button class="btn phone" style="margin-top:8px;min-height:46px" onclick="demo('Phone')">متابعة</button>
+    </div>
+    <div class="terms"><span class="shield">◆</span><span>يجب أن يكون عمرك 18 سنة أو أكثر لاستخدام التطبيق. بالمتابعة، أنت توافق على شروط الاستخدام وسياسة الخصوصية.</span></div>
+    <button class="settings" onclick="alert('إعدادات الخادم ستتوفر في لوحة الإدارة.')">⚙ إعدادات الخادم / Server settings</button>
+    <p class="note">واجهة تجريبية: تسجيل Google وFacebook ورمز SMS يحتاج ربط خدمات المصادقة قبل الإطلاق.</p>
+  </section>
+</main>
+<script>
+function demo(provider){alert('تم تجهيز واجهة '+provider+'؛ يلزم ربط مزود المصادقة لتفعيل تسجيل الدخول الحقيقي.');}
+</script>
+</body></html>
